@@ -33,7 +33,7 @@ contents looks like this
 * [Example Section B](#example_section_b)
 ```
 
-<a name="example_subection"></a>
+<a name="example_subsection"></a>
 ### Example Subsection 
 
 This is the text of a subsection.  It too can be whatever.
