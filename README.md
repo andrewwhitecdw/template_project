@@ -16,7 +16,7 @@ and a README.md with appropriate content formatting.
 ## Example Section A
 
 This is the text of the first section.  It can be whatever.  Notice in the raw
-markdown how we specify the header linke with the  following code
+markdown how we specify the header link with the following code
 
 ```markdown
 <a name="example_section_a"></a>
